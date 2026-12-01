@@ -74,6 +74,25 @@ description: BOTC(시계탑에 흐른 피) 홈브류 캐릭터·커스텀 스크
 - 검증 규칙 P1~P9를 적용하고, 자동 수정 금지 항목(P6, P9 등)은 코드를 만들기 전에 보고하고 사용자의 결정을 기다린다.
 - 결과는 JSON 코드 블록을 먼저 보여 주고, 파일로도 전달한다. 저장 안내 문구는 YAML의 `output.footer`를 따른다.
 
+**특수 기능(`special`) 자동 넣기** — 홈브류 캐릭터마다 `ability`·`firstNightReminder`·`otherNightReminder`를 읽고, 온라인 시계피 앱에서 따로 동작해야 하는 내용이 있으면 YAML `special_ref`의 항목을 `special`에 넣는다. 공식 캐릭터는 마스터 데이터를 그대로 둔다.
+
+| 문구 단서 (예) | 넣을 값 (type / name) |
+|---|---|
+| 비밀 투표, 눈을 감고 투표, 투표 결과는 이야기꾼만 | `vote` / `hidden` |
+| 투표가 N표로 셈 / 두 배로 셈 | `vote` / `multiplier` (+ `value`) |
+| 그리모어(마도서)를 봄 | `signal` / `grimoire` |
+| 가방에 넣지 않음, 다른 캐릭터인 줄 앎 | `selection` / `bag-disabled` |
+| 여러 명이 같은 캐릭터 | `selection` / `bag-duplicate` |
+| 지목한 플레이어로 투표 시작 | `ability` / `pointing` |
+| 사용한 유령 투표를 돌려받음 | `ability` / `ghost-votes` |
+| 밤에 눈을 떠도 됨 | `player` / `open-eyes` (+ `time: "night"`) |
+| 알림 토큰을 모두가 봄 | `reminder` / `public` |
+| 게임 끝에 이 캐릭터로 공개 | `reveal` / `replace-character` |
+
+- **확실하면 넣고 알린다.** JSON 아래에 "AI가 알아서 넣었습니다" 표를 붙인다: 캐릭터 · 근거 문구 · 넣은 값 · 앱에서 일어나는 일(쉬운 말). 예: `| (홈브류) ○○ | "죽으면 모든 투표가 비밀 투표가 됩니다" | vote / hidden | 투표 결과를 이야기꾼만 봅니다 |`
+- **필요해 보이지만 확실치 않으면 넣기 전에 묻는다.** "특수 기능을 넣을까요?"처럼 묻지 말고, 캐릭터가 실제로 그렇게 동작하는지를 묻는다. 형식: "온라인 시계피 앱에서 원활히 플레이하려면 JSON에 이 내용을 넣기를 권합니다. 혹시 ○○는 ~하나요? 맞다면 JSON에 추가해야 합니다." 예: "혹시 ○○가 살아 있는 동안 투표를 눈 감고 해서, 누가 손을 들었는지 이야기꾼만 아나요?"
+- 위 표에 없는 동작은 억지로 맞추지 않는다. `special_ref` 항목 중 정확히 맞는 것만 쓴다.
+
 ## C. 밤 리마인더 작성법
 
 `firstNightReminder`·`otherNightReminder`(이야기꾼이 밤에 보는 진행 문구)를 쓰는 규칙이다.

@@ -40,8 +40,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/steward_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/steward_1.webp"
+      "https://release.botc.app/resources/characters/carousel/steward_g.webp",
+      "https://release.botc.app/resources/characters/carousel/steward_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -68,8 +68,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/knight_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/knight_1.webp"
+      "https://release.botc.app/resources/characters/carousel/knight_g.webp",
+      "https://release.botc.app/resources/characters/carousel/knight_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -115,8 +115,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/chef_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/chef_1.webp"
+      "https://release.botc.app/resources/characters/tb/chef_g.webp",
+      "https://release.botc.app/resources/characters/tb/chef_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -144,8 +144,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/noble_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/noble_1.webp"
+      "https://release.botc.app/resources/characters/carousel/noble_g.webp",
+      "https://release.botc.app/resources/characters/carousel/noble_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -172,8 +172,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/investigator_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/investigator_1.webp"
+      "https://release.botc.app/resources/characters/tb/investigator_g.webp",
+      "https://release.botc.app/resources/characters/tb/investigator_e.webp"
     ],
     "jinxes": [
       {
@@ -205,8 +205,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/washerwoman_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/washerwoman_1.webp"
+      "https://release.botc.app/resources/characters/tb/washerwoman_g.webp",
+      "https://release.botc.app/resources/characters/tb/washerwoman_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -230,8 +230,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/clockmaker_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/clockmaker_1.webp"
+      "https://release.botc.app/resources/characters/snv/clockmaker_g.webp",
+      "https://release.botc.app/resources/characters/snv/clockmaker_e.webp"
     ],
     "jinxes": [
       {
@@ -293,8 +293,8 @@
     "otherNight": 73,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/grandmother_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/grandmother_1.webp"
+      "https://release.botc.app/resources/characters/bmr/grandmother_g.webp",
+      "https://release.botc.app/resources/characters/bmr/grandmother_e.webp"
     ],
     "jinxes": [
       {
@@ -330,8 +330,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/librarian_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/librarian_1.webp"
+      "https://release.botc.app/resources/characters/tb/librarian_g.webp",
+      "https://release.botc.app/resources/characters/tb/librarian_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -412,8 +412,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/shugenja_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/shugenja_1.webp"
+      "https://release.botc.app/resources/characters/carousel/shugenja_g.webp",
+      "https://release.botc.app/resources/characters/carousel/shugenja_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -489,8 +489,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/pixie_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/pixie_1.webp"
+      "https://release.botc.app/resources/characters/carousel/pixie_g.webp",
+      "https://release.botc.app/resources/characters/carousel/pixie_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -517,8 +517,8 @@
     "otherNight": 88,
     "setup": true,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/bountyhunter_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/bountyhunter_1.webp"
+      "https://release.botc.app/resources/characters/carousel/bountyhunter_g.webp",
+      "https://release.botc.app/resources/characters/carousel/bountyhunter_e.webp"
     ],
     "jinxes": [
       {
@@ -649,8 +649,8 @@
     "otherNight": 76,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/empath_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/empath_1.webp"
+      "https://release.botc.app/resources/characters/tb/empath_g.webp",
+      "https://release.botc.app/resources/characters/tb/empath_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -698,8 +698,8 @@
     "otherNight": 93,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/highpriestess_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/highpriestess_1.webp"
+      "https://release.botc.app/resources/characters/carousel/highpriestess_g.webp",
+      "https://release.botc.app/resources/characters/carousel/highpriestess_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -725,8 +725,8 @@
     "otherNight": 13,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/sailor_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/sailor_1.webp"
+      "https://release.botc.app/resources/characters/bmr/sailor_g.webp",
+      "https://release.botc.app/resources/characters/bmr/sailor_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -802,8 +802,8 @@
     "otherNight": 85,
     "setup": true,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/balloonist_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/balloonist_1.webp"
+      "https://release.botc.app/resources/characters/carousel/balloonist_g.webp",
+      "https://release.botc.app/resources/characters/carousel/balloonist_e.webp"
     ],
     "jinxes": [
       {
@@ -837,8 +837,8 @@
     "otherNight": 94,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/general_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/general_1.webp"
+      "https://release.botc.app/resources/characters/carousel/general_g.webp",
+      "https://release.botc.app/resources/characters/carousel/general_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -866,8 +866,8 @@
     "otherNight": 15,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/preacher_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/preacher_1.webp"
+      "https://release.botc.app/resources/characters/carousel/preacher_g.webp",
+      "https://release.botc.app/resources/characters/carousel/preacher_e.webp"
     ],
     "jinxes": [
       {
@@ -904,8 +904,8 @@
     "otherNight": 95,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/chambermaid_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/chambermaid_1.webp"
+      "https://release.botc.app/resources/characters/bmr/chambermaid_g.webp",
+      "https://release.botc.app/resources/characters/bmr/chambermaid_e.webp"
     ],
     "jinxes": [
       {
@@ -936,8 +936,8 @@
     "otherNight": 86,
     "setup": true,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/villageidiot_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/villageidiot_1.webp"
+      "https://release.botc.app/resources/characters/carousel/villageidiot_g.webp",
+      "https://release.botc.app/resources/characters/carousel/villageidiot_e.webp"
     ],
     "jinxes": [
       {
@@ -977,8 +977,8 @@
     "otherNight": 23,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/snakecharmer_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/snakecharmer_1.webp"
+      "https://release.botc.app/resources/characters/snv/snakecharmer_g.webp",
+      "https://release.botc.app/resources/characters/snv/snakecharmer_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -1033,8 +1033,8 @@
     "otherNight": 96,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/mathematician_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/mathematician_1.webp"
+      "https://release.botc.app/resources/characters/snv/mathematician_g.webp",
+      "https://release.botc.app/resources/characters/snv/mathematician_e.webp"
     ],
     "jinxes": [
       {
@@ -1075,8 +1075,8 @@
     "otherNight": 87,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/king_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/king_1.webp"
+      "https://release.botc.app/resources/characters/carousel/king_g.webp",
+      "https://release.botc.app/resources/characters/carousel/king_e.webp"
     ],
     "jinxes": [
       {
@@ -1109,8 +1109,8 @@
     "otherNight": 79,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/dreamer_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/dreamer_1.webp"
+      "https://release.botc.app/resources/characters/snv/dreamer_g.webp",
+      "https://release.botc.app/resources/characters/snv/dreamer_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -1136,8 +1136,8 @@
     "otherNight": 77,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/fortuneteller_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/fortuneteller_1.webp"
+      "https://release.botc.app/resources/characters/tb/fortuneteller_g.webp",
+      "https://release.botc.app/resources/characters/tb/fortuneteller_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -1161,8 +1161,8 @@
     "otherNight": 90,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/cultleader_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/cultleader_1.webp"
+      "https://release.botc.app/resources/characters/carousel/cultleader_g.webp",
+      "https://release.botc.app/resources/characters/carousel/cultleader_e.webp"
     ],
     "jinxes": [
       {
@@ -1269,8 +1269,8 @@
     "otherNight": 80,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/flowergirl_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/flowergirl_1.webp"
+      "https://release.botc.app/resources/characters/snv/flowergirl_g.webp",
+      "https://release.botc.app/resources/characters/snv/flowergirl_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -1297,8 +1297,8 @@
     "otherNight": 81,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/towncrier_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/towncrier_1.webp"
+      "https://release.botc.app/resources/characters/snv/towncrier_g.webp",
+      "https://release.botc.app/resources/characters/snv/towncrier_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -1346,8 +1346,8 @@
     "otherNight": 82,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/oracle_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/oracle_1.webp"
+      "https://release.botc.app/resources/characters/snv/oracle_g.webp",
+      "https://release.botc.app/resources/characters/snv/oracle_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -1373,8 +1373,8 @@
     "otherNight": 78,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/undertaker_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/undertaker_1.webp"
+      "https://release.botc.app/resources/characters/tb/undertaker_g.webp",
+      "https://release.botc.app/resources/characters/tb/undertaker_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -1402,8 +1402,8 @@
     "otherNight": 19,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/innkeeper_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/innkeeper_1.webp"
+      "https://release.botc.app/resources/characters/bmr/innkeeper_g.webp",
+      "https://release.botc.app/resources/characters/bmr/innkeeper_e.webp"
     ],
     "jinxes": [
       {
@@ -1438,8 +1438,8 @@
     "otherNight": 24,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/monk_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/monk_1.webp"
+      "https://release.botc.app/resources/characters/tb/monk_g.webp",
+      "https://release.botc.app/resources/characters/tb/monk_e.webp"
     ],
     "jinxes": [
       {
@@ -1474,8 +1474,8 @@
     "otherNight": 21,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/gambler_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/gambler_1.webp"
+      "https://release.botc.app/resources/characters/bmr/gambler_g.webp",
+      "https://release.botc.app/resources/characters/bmr/gambler_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -1502,8 +1502,8 @@
     "otherNight": 22,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/acrobat_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/acrobat_1.webp"
+      "https://release.botc.app/resources/characters/carousel/acrobat_g.webp",
+      "https://release.botc.app/resources/characters/carousel/acrobat_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -1605,8 +1605,8 @@
     "otherNight": 36,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/exorcist_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/exorcist_1.webp"
+      "https://release.botc.app/resources/characters/bmr/exorcist_g.webp",
+      "https://release.botc.app/resources/characters/bmr/exorcist_e.webp"
     ],
     "jinxes": [
       {
@@ -1646,8 +1646,8 @@
     "otherNight": 37,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/lycanthrope_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/lycanthrope_1.webp"
+      "https://release.botc.app/resources/characters/carousel/lycanthrope_g.webp",
+      "https://release.botc.app/resources/characters/carousel/lycanthrope_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -1695,8 +1695,8 @@
     "otherNight": 58,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/gossip_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/gossip_1.webp"
+      "https://release.botc.app/resources/characters/bmr/gossip_g.webp",
+      "https://release.botc.app/resources/characters/bmr/gossip_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -1720,8 +1720,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/savant_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/savant_1.webp"
+      "https://release.botc.app/resources/characters/snv/savant_g.webp",
+      "https://release.botc.app/resources/characters/snv/savant_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -1770,8 +1770,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/alsaahir_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/alsaahir_1.webp"
+      "https://release.botc.app/resources/characters/carousel/alsaahir_g.webp",
+      "https://release.botc.app/resources/characters/carousel/alsaahir_e.webp"
     ],
     "jinxes": [
       {
@@ -1848,8 +1848,8 @@
     "otherNight": 14,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/engineer_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/engineer_1.webp"
+      "https://release.botc.app/resources/characters/carousel/engineer_g.webp",
+      "https://release.botc.app/resources/characters/carousel/engineer_e.webp"
     ],
     "jinxes": [
       {
@@ -1884,8 +1884,8 @@
     "otherNight": 89,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/nightwatchman_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/nightwatchman_1.webp"
+      "https://release.botc.app/resources/characters/carousel/nightwatchman_g.webp",
+      "https://release.botc.app/resources/characters/carousel/nightwatchman_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -1914,8 +1914,8 @@
     "otherNight": 18,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/courtier_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/courtier_1.webp"
+      "https://release.botc.app/resources/characters/bmr/courtier_g.webp",
+      "https://release.botc.app/resources/characters/bmr/courtier_e.webp"
     ],
     "jinxes": [
       {
@@ -1979,8 +1979,8 @@
     "otherNight": 83,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/seamstress_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/seamstress_1.webp"
+      "https://release.botc.app/resources/characters/snv/seamstress_g.webp",
+      "https://release.botc.app/resources/characters/snv/seamstress_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -2008,8 +2008,8 @@
     "otherNight": 11,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/philosopher_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/philosopher_1.webp"
+      "https://release.botc.app/resources/characters/snv/philosopher_g.webp",
+      "https://release.botc.app/resources/characters/snv/philosopher_e.webp"
     ],
     "jinxes": [
       {
@@ -2040,8 +2040,8 @@
     "otherNight": 67,
     "setup": true,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/huntsman_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/huntsman_1.webp"
+      "https://release.botc.app/resources/characters/carousel/huntsman_g.webp",
+      "https://release.botc.app/resources/characters/carousel/huntsman_e.webp"
     ],
     "jinxes": [
       {
@@ -2103,8 +2103,8 @@
     "otherNight": 65,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/professor_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/professor_1.webp"
+      "https://release.botc.app/resources/characters/bmr/professor_g.webp",
+      "https://release.botc.app/resources/characters/bmr/professor_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -2130,8 +2130,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/artist_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/artist_1.webp"
+      "https://release.botc.app/resources/characters/snv/artist_g.webp",
+      "https://release.botc.app/resources/characters/snv/artist_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -2157,8 +2157,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/slayer_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/slayer_1.webp"
+      "https://release.botc.app/resources/characters/tb/slayer_g.webp",
+      "https://release.botc.app/resources/characters/tb/slayer_e.webp"
     ],
     "jinxes": [
       {
@@ -2189,8 +2189,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/fisherman_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/fisherman_1.webp"
+      "https://release.botc.app/resources/characters/carousel/fisherman_g.webp",
+      "https://release.botc.app/resources/characters/carousel/fisherman_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -2317,8 +2317,8 @@
     "otherNight": 38,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/princess_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/princess_1.webp"
+      "https://release.botc.app/resources/characters/carousel/princess_g.webp",
+      "https://release.botc.app/resources/characters/carousel/princess_e.webp"
     ],
     "jinxes": [
       {
@@ -2357,8 +2357,8 @@
     "otherNight": 84,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/juggler_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/juggler_1.webp"
+      "https://release.botc.app/resources/characters/snv/juggler_g.webp",
+      "https://release.botc.app/resources/characters/snv/juggler_e.webp"
     ],
     "jinxes": [
       {
@@ -2471,8 +2471,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/soldier_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/soldier_1.webp"
+      "https://release.botc.app/resources/characters/tb/soldier_g.webp",
+      "https://release.botc.app/resources/characters/tb/soldier_e.webp"
     ],
     "jinxes": [
       {
@@ -2531,8 +2531,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/alchemist_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/alchemist_1.webp"
+      "https://release.botc.app/resources/characters/carousel/alchemist_g.webp",
+      "https://release.botc.app/resources/characters/carousel/alchemist_e.webp"
     ],
     "jinxes": [
       {
@@ -2592,8 +2592,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/cannibal_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/cannibal_1.webp"
+      "https://release.botc.app/resources/characters/carousel/cannibal_g.webp",
+      "https://release.botc.app/resources/characters/carousel/cannibal_e.webp"
     ],
     "jinxes": [
       {
@@ -2638,8 +2638,8 @@
     "otherNight": 69,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/amnesiac_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/amnesiac_1.webp"
+      "https://release.botc.app/resources/characters/carousel/amnesiac_g.webp",
+      "https://release.botc.app/resources/characters/carousel/amnesiac_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -2709,8 +2709,8 @@
     "otherNight": 70,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/farmer_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/farmer_1.webp"
+      "https://release.botc.app/resources/characters/carousel/farmer_g.webp",
+      "https://release.botc.app/resources/characters/carousel/farmer_e.webp"
     ],
     "jinxes": [
       {
@@ -2745,8 +2745,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/minstrel_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/minstrel_1.webp"
+      "https://release.botc.app/resources/characters/bmr/minstrel_g.webp",
+      "https://release.botc.app/resources/characters/bmr/minstrel_e.webp"
     ],
     "jinxes": [
       {
@@ -2775,8 +2775,8 @@
     "otherNight": 75,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/ravenkeeper_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/ravenkeeper_1.webp"
+      "https://release.botc.app/resources/characters/tb/ravenkeeper_g.webp",
+      "https://release.botc.app/resources/characters/tb/ravenkeeper_e.webp"
     ],
     "jinxes": [
       {
@@ -2884,8 +2884,8 @@
     "otherNight": 63,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/sage_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/sage_1.webp"
+      "https://release.botc.app/resources/characters/snv/sage_g.webp",
+      "https://release.botc.app/resources/characters/snv/sage_e.webp"
     ],
     "jinxes": [
       {
@@ -2922,8 +2922,8 @@
     "otherNight": 66,
     "setup": true,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/choirboy_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/choirboy_1.webp"
+      "https://release.botc.app/resources/characters/carousel/choirboy_g.webp",
+      "https://release.botc.app/resources/characters/carousel/choirboy_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": {
@@ -2954,8 +2954,8 @@
     "otherNight": 64,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/banshee_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/banshee_1.webp"
+      "https://release.botc.app/resources/characters/carousel/banshee_g.webp",
+      "https://release.botc.app/resources/characters/carousel/banshee_e.webp"
     ],
     "jinxes": [
       {
@@ -3019,8 +3019,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/tealady_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/tealady_1.webp"
+      "https://release.botc.app/resources/characters/bmr/tealady_g.webp",
+      "https://release.botc.app/resources/characters/bmr/tealady_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -3114,8 +3114,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/mayor_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/mayor_1.webp"
+      "https://release.botc.app/resources/characters/tb/mayor_g.webp",
+      "https://release.botc.app/resources/characters/tb/mayor_e.webp"
     ],
     "jinxes": [
       {
@@ -3150,8 +3150,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/fool_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/fool_1.webp"
+      "https://release.botc.app/resources/characters/bmr/fool_g.webp",
+      "https://release.botc.app/resources/characters/bmr/fool_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -3177,8 +3177,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/virgin_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/virgin_1.webp"
+      "https://release.botc.app/resources/characters/tb/virgin_g.webp",
+      "https://release.botc.app/resources/characters/tb/virgin_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -3202,8 +3202,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/magician_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/magician_1.webp"
+      "https://release.botc.app/resources/characters/carousel/magician_g.webp",
+      "https://release.botc.app/resources/characters/carousel/magician_e.webp"
     ],
     "jinxes": [
       {
@@ -3285,8 +3285,8 @@
     "otherNight": 0,
     "setup": true,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/atheist_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/atheist_1.webp"
+      "https://release.botc.app/resources/characters/carousel/atheist_g.webp",
+      "https://release.botc.app/resources/characters/carousel/atheist_e.webp"
     ],
     "jinxes": [
       {
@@ -3447,8 +3447,8 @@
     "otherNight": 12,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/poppygrower_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/poppygrower_1.webp"
+      "https://release.botc.app/resources/characters/carousel/poppygrower_g.webp",
+      "https://release.botc.app/resources/characters/carousel/poppygrower_e.webp"
     ],
     "jinxes": [
       {
@@ -3489,8 +3489,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/pacifist_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/pacifist_1.webp"
+      "https://release.botc.app/resources/characters/bmr/pacifist_g.webp",
+      "https://release.botc.app/resources/characters/bmr/pacifist_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -3541,8 +3541,8 @@
     "otherNight": 91,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/butler_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/butler_1.webp"
+      "https://release.botc.app/resources/characters/tb/butler_g.webp",
+      "https://release.botc.app/resources/characters/tb/butler_e.webp"
     ],
     "jinxes": [
       {
@@ -3601,8 +3601,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/goon_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/goon_1.webp"
+      "https://release.botc.app/resources/characters/bmr/goon_g.webp",
+      "https://release.botc.app/resources/characters/bmr/goon_e.webp"
     ],
     "jinxes": [
       {
@@ -3711,8 +3711,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/ogre_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/ogre_1.webp"
+      "https://release.botc.app/resources/characters/carousel/ogre_g.webp",
+      "https://release.botc.app/resources/characters/carousel/ogre_e.webp"
     ],
     "jinxes": [
       {
@@ -3757,8 +3757,8 @@
     "otherNight": 35,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/lunatic_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/lunatic_1.webp"
+      "https://release.botc.app/resources/characters/bmr/lunatic_g.webp",
+      "https://release.botc.app/resources/characters/bmr/lunatic_e.webp"
     ],
     "jinxes": [
       {
@@ -3816,8 +3816,8 @@
     "otherNight": 0,
     "setup": true,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/hermit_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/hermit_1.webp"
+      "https://release.botc.app/resources/characters/carousel/hermit_g.webp",
+      "https://release.botc.app/resources/characters/carousel/hermit_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": {
@@ -3848,8 +3848,8 @@
     "otherNight": 0,
     "setup": true,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/drunk_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/drunk_1.webp"
+      "https://release.botc.app/resources/characters/tb/drunk_g.webp",
+      "https://release.botc.app/resources/characters/tb/drunk_e.webp"
     ],
     "jinxes": [
       {
@@ -3884,8 +3884,8 @@
     "otherNight": 71,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/tinker_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/tinker_1.webp"
+      "https://release.botc.app/resources/characters/bmr/tinker_g.webp",
+      "https://release.botc.app/resources/characters/bmr/tinker_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -3909,8 +3909,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/recluse_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/recluse_1.webp"
+      "https://release.botc.app/resources/characters/tb/recluse_g.webp",
+      "https://release.botc.app/resources/characters/tb/recluse_e.webp"
     ],
     "jinxes": [
       {
@@ -3945,8 +3945,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/golem_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/golem_1.webp"
+      "https://release.botc.app/resources/characters/carousel/golem_g.webp",
+      "https://release.botc.app/resources/characters/carousel/golem_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -3996,8 +3996,8 @@
     "otherNight": 61,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/sweetheart_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/sweetheart_1.webp"
+      "https://release.botc.app/resources/characters/snv/sweetheart_g.webp",
+      "https://release.botc.app/resources/characters/snv/sweetheart_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -4023,8 +4023,8 @@
     "otherNight": 62,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/plaguedoctor_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/plaguedoctor_1.webp"
+      "https://release.botc.app/resources/characters/carousel/plaguedoctor_g.webp",
+      "https://release.botc.app/resources/characters/carousel/plaguedoctor_e.webp"
     ],
     "jinxes": [
       {
@@ -4085,8 +4085,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/klutz_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/klutz_1.webp"
+      "https://release.botc.app/resources/characters/snv/klutz_g.webp",
+      "https://release.botc.app/resources/characters/snv/klutz_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -4112,8 +4112,8 @@
     "otherNight": 72,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/moonchild_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/moonchild_1.webp"
+      "https://release.botc.app/resources/characters/bmr/moonchild_g.webp",
+      "https://release.botc.app/resources/characters/bmr/moonchild_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -4137,8 +4137,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/saint_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/saint_1.webp"
+      "https://release.botc.app/resources/characters/tb/saint_g.webp",
+      "https://release.botc.app/resources/characters/tb/saint_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -4164,8 +4164,8 @@
     "otherNight": 60,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/barber_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/barber_1.webp"
+      "https://release.botc.app/resources/characters/snv/barber_g.webp",
+      "https://release.botc.app/resources/characters/snv/barber_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -4191,8 +4191,8 @@
     "otherNight": 59,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/hatter_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/hatter_1.webp"
+      "https://release.botc.app/resources/characters/carousel/hatter_g.webp",
+      "https://release.botc.app/resources/characters/carousel/hatter_e.webp"
     ],
     "jinxes": [
       {
@@ -4233,8 +4233,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/mutant_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/mutant_1.webp"
+      "https://release.botc.app/resources/characters/snv/mutant_g.webp",
+      "https://release.botc.app/resources/characters/snv/mutant_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -4312,8 +4312,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/politician_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/politician_1.webp"
+      "https://release.botc.app/resources/characters/carousel/politician_g.webp",
+      "https://release.botc.app/resources/characters/carousel/politician_e.webp"
     ],
     "jinxes": [
       {
@@ -4354,8 +4354,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/zealot_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/zealot_1.webp"
+      "https://release.botc.app/resources/characters/carousel/zealot_g.webp",
+      "https://release.botc.app/resources/characters/carousel/zealot_e.webp"
     ],
     "jinxes": [
       {
@@ -4416,8 +4416,8 @@
     "otherNight": 68,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/damsel_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/damsel_1.webp"
+      "https://release.botc.app/resources/characters/carousel/damsel_g.webp",
+      "https://release.botc.app/resources/characters/carousel/damsel_e.webp"
     ],
     "jinxes": [
       {
@@ -4503,8 +4503,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/snitch_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/snitch_1.webp"
+      "https://release.botc.app/resources/characters/carousel/snitch_g.webp",
+      "https://release.botc.app/resources/characters/carousel/snitch_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -4556,8 +4556,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/heretic_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/heretic_1.webp"
+      "https://release.botc.app/resources/characters/carousel/heretic_g.webp",
+      "https://release.botc.app/resources/characters/carousel/heretic_e.webp"
     ],
     "jinxes": [
       {
@@ -4613,8 +4613,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/puzzlemaster_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/puzzlemaster_1.webp"
+      "https://release.botc.app/resources/characters/carousel/puzzlemaster_g.webp",
+      "https://release.botc.app/resources/characters/carousel/puzzlemaster_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -4641,8 +4641,8 @@
     "otherNight": 32,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/mezepheles_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/mezepheles_1.webp"
+      "https://release.botc.app/resources/characters/carousel/mezepheles_e.webp",
+      "https://release.botc.app/resources/characters/carousel/mezepheles_g.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -4669,8 +4669,8 @@
     "otherNight": 57,
     "setup": true,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/godfather_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/godfather_1.webp"
+      "https://release.botc.app/resources/characters/bmr/godfather_e.webp",
+      "https://release.botc.app/resources/characters/bmr/godfather_g.webp"
     ],
     "jinxes": [
       {
@@ -4706,8 +4706,8 @@
     "otherNight": 17,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/poisoner_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/poisoner_1.webp"
+      "https://release.botc.app/resources/characters/tb/poisoner_e.webp",
+      "https://release.botc.app/resources/characters/tb/poisoner_g.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -4759,8 +4759,8 @@
     "otherNight": 26,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/devilsadvocate_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/devilsadvocate_1.webp"
+      "https://release.botc.app/resources/characters/bmr/devilsadvocate_e.webp",
+      "https://release.botc.app/resources/characters/bmr/devilsadvocate_g.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -4784,8 +4784,8 @@
     "otherNight": 92,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/spy_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/spy_1.webp"
+      "https://release.botc.app/resources/characters/tb/spy_e.webp",
+      "https://release.botc.app/resources/characters/tb/spy_g.webp"
     ],
     "jinxes": [
       {
@@ -4841,8 +4841,8 @@
     "otherNight": 31,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/harpy_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/harpy_1.webp"
+      "https://release.botc.app/resources/characters/carousel/harpy_e.webp",
+      "https://release.botc.app/resources/characters/carousel/harpy_g.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -4868,8 +4868,8 @@
     "otherNight": 27,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/witch_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/witch_1.webp"
+      "https://release.botc.app/resources/characters/snv/witch_e.webp",
+      "https://release.botc.app/resources/characters/snv/witch_g.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -4895,8 +4895,8 @@
     "otherNight": 28,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/cerenovus_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/cerenovus_1.webp"
+      "https://release.botc.app/resources/characters/snv/cerenovus_e.webp",
+      "https://release.botc.app/resources/characters/snv/cerenovus_g.webp"
     ],
     "jinxes": [
       {
@@ -4927,8 +4927,8 @@
     "otherNight": 30,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/fearmonger_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/fearmonger_1.webp"
+      "https://release.botc.app/resources/characters/carousel/fearmonger_e.webp",
+      "https://release.botc.app/resources/characters/carousel/fearmonger_g.webp"
     ],
     "jinxes": [
       {
@@ -5016,8 +5016,8 @@
     "otherNight": 29,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/pithag_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/pithag_1.webp"
+      "https://release.botc.app/resources/characters/snv/pithag_e.webp",
+      "https://release.botc.app/resources/characters/snv/pithag_g.webp"
     ],
     "jinxes": [
       {
@@ -5078,8 +5078,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/psychopath_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/psychopath_1.webp"
+      "https://release.botc.app/resources/characters/carousel/psychopath_e.webp",
+      "https://release.botc.app/resources/characters/carousel/psychopath_g.webp"
     ],
     "jinxes": [
       {
@@ -5136,8 +5136,8 @@
     "otherNight": 56,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/assassin_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/assassin_1.webp"
+      "https://release.botc.app/resources/characters/bmr/assassin_e.webp",
+      "https://release.botc.app/resources/characters/bmr/assassin_g.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -5189,8 +5189,8 @@
     "otherNight": 20,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/wizard_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/wizard_1.webp"
+      "https://release.botc.app/resources/characters/carousel/wizard_e.webp",
+      "https://release.botc.app/resources/characters/carousel/wizard_g.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -5217,8 +5217,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/widow_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/widow_1.webp"
+      "https://release.botc.app/resources/characters/carousel/widow_e.webp",
+      "https://release.botc.app/resources/characters/carousel/widow_g.webp"
     ],
     "jinxes": [
       {
@@ -5300,8 +5300,8 @@
     "otherNight": 16,
     "setup": true,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/xaan_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/xaan_1.webp"
+      "https://release.botc.app/resources/characters/carousel/xaan_e.webp",
+      "https://release.botc.app/resources/characters/carousel/xaan_g.webp"
     ],
     "jinxes": null,
     "setupAdjust": {
@@ -5357,8 +5357,8 @@
     "otherNight": 0,
     "setup": true,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/marionette_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/marionette_1.webp"
+      "https://release.botc.app/resources/characters/carousel/marionette_e.webp",
+      "https://release.botc.app/resources/characters/carousel/marionette_g.webp"
     ],
     "jinxes": [
       {
@@ -5453,8 +5453,8 @@
     "otherNight": 4,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/wraith_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/wraith_1.webp"
+      "https://release.botc.app/resources/characters/carousel/wraith_e.webp",
+      "https://release.botc.app/resources/characters/carousel/wraith_g.webp"
     ],
     "jinxes": [
       {
@@ -5519,8 +5519,8 @@
     "otherNight": 34,
     "setup": true,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/summoner_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/summoner_1.webp"
+      "https://release.botc.app/resources/characters/carousel/summoner_e.webp",
+      "https://release.botc.app/resources/characters/carousel/summoner_g.webp"
     ],
     "jinxes": [
       {
@@ -5608,8 +5608,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/eviltwin_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/eviltwin_1.webp"
+      "https://release.botc.app/resources/characters/snv/eviltwin_e.webp",
+      "https://release.botc.app/resources/characters/snv/eviltwin_g.webp"
     ],
     "jinxes": [
       {
@@ -5664,8 +5664,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/goblin_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/goblin_1.webp"
+      "https://release.botc.app/resources/characters/carousel/goblin_e.webp",
+      "https://release.botc.app/resources/characters/carousel/goblin_g.webp"
     ],
     "jinxes": [
       {
@@ -5698,8 +5698,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/boomdandy_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/boomdandy_1.webp"
+      "https://release.botc.app/resources/characters/carousel/boomdandy_e.webp",
+      "https://release.botc.app/resources/characters/carousel/boomdandy_g.webp"
     ],
     "jinxes": [
       {
@@ -5728,8 +5728,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/mastermind_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/mastermind_1.webp"
+      "https://release.botc.app/resources/characters/bmr/mastermind_e.webp",
+      "https://release.botc.app/resources/characters/bmr/mastermind_g.webp"
     ],
     "jinxes": [
       {
@@ -5772,8 +5772,8 @@
     "otherNight": 33,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/scarletwoman_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/scarletwoman_1.webp"
+      "https://release.botc.app/resources/characters/tb/scarletwoman_e.webp",
+      "https://release.botc.app/resources/characters/tb/scarletwoman_g.webp"
     ],
     "jinxes": [
       {
@@ -5865,8 +5865,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/vizier_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/vizier_1.webp"
+      "https://release.botc.app/resources/characters/carousel/vizier_e.webp",
+      "https://release.botc.app/resources/characters/carousel/vizier_g.webp"
     ],
     "jinxes": [
       {
@@ -5930,8 +5930,8 @@
     "otherNight": 25,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/organgrinder_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/organgrinder_1.webp"
+      "https://release.botc.app/resources/characters/carousel/organgrinder_e.webp",
+      "https://release.botc.app/resources/characters/carousel/organgrinder_g.webp"
     ],
     "jinxes": [
       {
@@ -5997,8 +5997,8 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/boffin_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/boffin_1.webp"
+      "https://release.botc.app/resources/characters/carousel/boffin_e.webp",
+      "https://release.botc.app/resources/characters/carousel/boffin_g.webp"
     ],
     "jinxes": [
       {
@@ -6129,8 +6129,8 @@
     "otherNight": 0,
     "setup": true,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/baron_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/baron_1.webp"
+      "https://release.botc.app/resources/characters/tb/baron_e.webp",
+      "https://release.botc.app/resources/characters/tb/baron_g.webp"
     ],
     "jinxes": [
       {
@@ -6248,8 +6248,8 @@
     "otherNight": 54,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/yaggababble_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/yaggababble_1.webp"
+      "https://release.botc.app/resources/characters/carousel/yaggababble_e.webp",
+      "https://release.botc.app/resources/characters/carousel/yaggababble_g.webp"
     ],
     "jinxes": [
       {
@@ -6337,8 +6337,8 @@
     "otherNight": 42,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/pukka_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/pukka_1.webp"
+      "https://release.botc.app/resources/characters/bmr/pukka_e.webp",
+      "https://release.botc.app/resources/characters/bmr/pukka_g.webp"
     ],
     "jinxes": [
       {
@@ -6400,8 +6400,8 @@
     "otherNight": 53,
     "setup": true,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/lilmonsta_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/lilmonsta_1.webp"
+      "https://release.botc.app/resources/characters/carousel/lilmonsta_e.webp",
+      "https://release.botc.app/resources/characters/carousel/lilmonsta_g.webp"
     ],
     "jinxes": [
       {
@@ -6493,8 +6493,8 @@
     "otherNight": 46,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/nodashii_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/nodashii_1.webp"
+      "https://release.botc.app/resources/characters/snv/nodashii_e.webp",
+      "https://release.botc.app/resources/characters/snv/nodashii_g.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -6520,8 +6520,8 @@
     "otherNight": 40,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/imp_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/imp_1.webp"
+      "https://release.botc.app/resources/characters/tb/imp_e.webp",
+      "https://release.botc.app/resources/characters/tb/imp_g.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -6549,8 +6549,8 @@
     "otherNight": 43,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/shabaloth_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/shabaloth_1.webp"
+      "https://release.botc.app/resources/characters/bmr/shabaloth_e.webp",
+      "https://release.botc.app/resources/characters/bmr/shabaloth_g.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -6601,8 +6601,8 @@
     "otherNight": 50,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/ojo_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/ojo_1.webp"
+      "https://release.botc.app/resources/characters/carousel/ojo_e.webp",
+      "https://release.botc.app/resources/characters/carousel/ojo_g.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -6628,8 +6628,8 @@
     "otherNight": 55,
     "setup": true,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/kazali_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/kazali_1.webp"
+      "https://release.botc.app/resources/characters/carousel/kazali_e.webp",
+      "https://release.botc.app/resources/characters/carousel/kazali_g.webp"
     ],
     "jinxes": [
       {
@@ -6676,8 +6676,8 @@
     "otherNight": 44,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/po_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/po_1.webp"
+      "https://release.botc.app/resources/characters/bmr/po_e.webp",
+      "https://release.botc.app/resources/characters/bmr/po_g.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -6761,8 +6761,8 @@
     "otherNight": 41,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/zombuul_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/zombuul_1.webp"
+      "https://release.botc.app/resources/characters/bmr/zombuul_e.webp",
+      "https://release.botc.app/resources/characters/bmr/zombuul_g.webp"
     ],
     "jinxes": [
       {
@@ -6853,8 +6853,8 @@
     "otherNight": 49,
     "setup": true,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/vigormortis_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/vigormortis_1.webp"
+      "https://release.botc.app/resources/characters/snv/vigormortis_e.webp",
+      "https://release.botc.app/resources/characters/snv/vigormortis_g.webp"
     ],
     "jinxes": [
       {
@@ -6890,8 +6890,8 @@
     "otherNight": 47,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/vortox_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/vortox_1.webp"
+      "https://release.botc.app/resources/characters/snv/vortox_e.webp",
+      "https://release.botc.app/resources/characters/snv/vortox_g.webp"
     ],
     "jinxes": [
       {
@@ -6977,8 +6977,8 @@
     "otherNight": 39,
     "setup": true,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/legion_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/legion_1.webp"
+      "https://release.botc.app/resources/characters/carousel/legion_e.webp",
+      "https://release.botc.app/resources/characters/carousel/legion_g.webp"
     ],
     "jinxes": [
       {
@@ -7043,8 +7043,8 @@
     "otherNight": 45,
     "setup": true,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/fanggu_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/fanggu_1.webp"
+      "https://release.botc.app/resources/characters/snv/fanggu_e.webp",
+      "https://release.botc.app/resources/characters/snv/fanggu_g.webp"
     ],
     "jinxes": [
       {
@@ -7105,8 +7105,8 @@
     "otherNight": 48,
     "setup": true,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/lordoftyphon_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/lordoftyphon_1.webp"
+      "https://release.botc.app/resources/characters/carousel/lordoftyphon_e.webp",
+      "https://release.botc.app/resources/characters/carousel/lordoftyphon_g.webp"
     ],
     "jinxes": [
       {
@@ -7143,8 +7143,8 @@
     "otherNight": 52,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/lleech_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/lleech_1.webp"
+      "https://release.botc.app/resources/characters/carousel/lleech_e.webp",
+      "https://release.botc.app/resources/characters/carousel/lleech_g.webp"
     ],
     "jinxes": [
       {
@@ -7185,8 +7185,8 @@
     "otherNight": 51,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/alhadikhia_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/alhadikhia_1.webp"
+      "https://release.botc.app/resources/characters/carousel/alhadikhia_e.webp",
+      "https://release.botc.app/resources/characters/carousel/alhadikhia_g.webp"
     ],
     "jinxes": [
       {
@@ -7332,8 +7332,8 @@
     "otherNight": 97,
     "setup": true,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/riot_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/riot_1.webp"
+      "https://release.botc.app/resources/characters/carousel/riot_e.webp",
+      "https://release.botc.app/resources/characters/carousel/riot_g.webp"
     ],
     "jinxes": [
       {
@@ -7437,8 +7437,8 @@
     "otherNight": 99,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/leviathan_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/leviathan_1.webp"
+      "https://release.botc.app/resources/characters/carousel/leviathan_e.webp",
+      "https://release.botc.app/resources/characters/carousel/leviathan_g.webp"
     ],
     "jinxes": [
       {
@@ -7539,8 +7539,9 @@
     "otherNight": 8,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/thief_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/thief_1.webp"
+      "https://release.botc.app/resources/characters/tb/thief.webp",
+      "https://release.botc.app/resources/characters/tb/thief_g.webp",
+      "https://release.botc.app/resources/characters/tb/thief_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -7566,8 +7567,9 @@
     "otherNight": 7,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/bureaucrat_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/bureaucrat_1.webp"
+      "https://release.botc.app/resources/characters/tb/bureaucrat.webp",
+      "https://release.botc.app/resources/characters/tb/bureaucrat_g.webp",
+      "https://release.botc.app/resources/characters/tb/bureaucrat_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -7594,8 +7596,9 @@
     "otherNight": 6,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/barista_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/barista_1.webp"
+      "https://release.botc.app/resources/characters/snv/barista.webp",
+      "https://release.botc.app/resources/characters/snv/barista_g.webp",
+      "https://release.botc.app/resources/characters/snv/barista_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -7622,8 +7625,9 @@
     "otherNight": 9,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/harlot_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/harlot_1.webp"
+      "https://release.botc.app/resources/characters/snv/harlot.webp",
+      "https://release.botc.app/resources/characters/snv/harlot_g.webp",
+      "https://release.botc.app/resources/characters/snv/harlot_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -7647,8 +7651,9 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/butcher_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/butcher_1.webp"
+      "https://release.botc.app/resources/characters/snv/butcher.webp",
+      "https://release.botc.app/resources/characters/snv/butcher_g.webp",
+      "https://release.botc.app/resources/characters/snv/butcher_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -7674,8 +7679,9 @@
     "otherNight": 5,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/cacklejack_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/cacklejack_1.webp"
+      "https://release.botc.app/resources/characters/carousel/cacklejack.webp",
+      "https://release.botc.app/resources/characters/carousel/cacklejack_g.webp",
+      "https://release.botc.app/resources/characters/carousel/cacklejack_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -7699,8 +7705,9 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/gunslinger_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/gunslinger_1.webp"
+      "https://release.botc.app/resources/characters/tb/gunslinger.webp",
+      "https://release.botc.app/resources/characters/tb/gunslinger_g.webp",
+      "https://release.botc.app/resources/characters/tb/gunslinger_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -7724,8 +7731,9 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/matron_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/matron_1.webp"
+      "https://release.botc.app/resources/characters/bmr/matron.webp",
+      "https://release.botc.app/resources/characters/bmr/matron_g.webp",
+      "https://release.botc.app/resources/characters/bmr/matron_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -7749,8 +7757,9 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/gangster_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/gangster_1.webp"
+      "https://release.botc.app/resources/characters/carousel/gangster.webp",
+      "https://release.botc.app/resources/characters/carousel/gangster_g.webp",
+      "https://release.botc.app/resources/characters/carousel/gangster_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -7777,8 +7786,9 @@
     "otherNight": 10,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/bonecollector_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/bonecollector_1.webp"
+      "https://release.botc.app/resources/characters/snv/bonecollector.webp",
+      "https://release.botc.app/resources/characters/snv/bonecollector_g.webp",
+      "https://release.botc.app/resources/characters/snv/bonecollector_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -7804,8 +7814,9 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/judge_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/judge_1.webp"
+      "https://release.botc.app/resources/characters/bmr/judge.webp",
+      "https://release.botc.app/resources/characters/bmr/judge_g.webp",
+      "https://release.botc.app/resources/characters/bmr/judge_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -7831,8 +7842,9 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/apprentice_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/apprentice_1.webp"
+      "https://release.botc.app/resources/characters/bmr/apprentice.webp",
+      "https://release.botc.app/resources/characters/bmr/apprentice_g.webp",
+      "https://release.botc.app/resources/characters/bmr/apprentice_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -7906,8 +7918,9 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/bishop_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/bishop_1.webp"
+      "https://release.botc.app/resources/characters/bmr/bishop.webp",
+      "https://release.botc.app/resources/characters/bmr/bishop_g.webp",
+      "https://release.botc.app/resources/characters/bmr/bishop_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -7931,8 +7944,9 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/voudon_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/voudon_1.webp"
+      "https://release.botc.app/resources/characters/bmr/voudon.webp",
+      "https://release.botc.app/resources/characters/bmr/voudon_g.webp",
+      "https://release.botc.app/resources/characters/bmr/voudon_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -7956,8 +7970,9 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/beggar_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/beggar_1.webp"
+      "https://release.botc.app/resources/characters/tb/beggar.webp",
+      "https://release.botc.app/resources/characters/tb/beggar_g.webp",
+      "https://release.botc.app/resources/characters/tb/beggar_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -7981,8 +7996,9 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/deviant_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/deviant_1.webp"
+      "https://release.botc.app/resources/characters/snv/deviant.webp",
+      "https://release.botc.app/resources/characters/snv/deviant_g.webp",
+      "https://release.botc.app/resources/characters/snv/deviant_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -8006,8 +8022,9 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/scapegoat_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/scapegoat_1.webp"
+      "https://release.botc.app/resources/characters/tb/scapegoat.webp",
+      "https://release.botc.app/resources/characters/tb/scapegoat_g.webp",
+      "https://release.botc.app/resources/characters/tb/scapegoat_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -8033,8 +8050,9 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/gnome_0.webp",
-      "https://castleq.github.io/pocket-grimoire/img/official/gnome_1.webp"
+      "https://release.botc.app/resources/characters/carousel/gnome.webp",
+      "https://release.botc.app/resources/characters/carousel/gnome_g.webp",
+      "https://release.botc.app/resources/characters/carousel/gnome_e.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -8062,7 +8080,7 @@
     "otherNight": 2,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/duchess_0.webp"
+      "https://release.botc.app/resources/characters/fabled/duchess.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -8088,7 +8106,7 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/fibbin_0.webp"
+      "https://release.botc.app/resources/characters/fabled/fibbin.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -8112,7 +8130,7 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/fiddler_0.webp"
+      "https://release.botc.app/resources/characters/fabled/fiddler.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -8136,7 +8154,7 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/doomsayer_0.webp"
+      "https://release.botc.app/resources/characters/fabled/doomsayer.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -8162,7 +8180,7 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/spiritofivory_0.webp"
+      "https://release.botc.app/resources/characters/fabled/spiritofivory.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -8186,7 +8204,7 @@
     "otherNight": 0,
     "setup": true,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/sentinel_0.webp"
+      "https://release.botc.app/resources/characters/fabled/sentinel.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -8212,7 +8230,7 @@
     "otherNight": 3,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/toymaker_0.webp"
+      "https://release.botc.app/resources/characters/fabled/toymaker.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -8236,7 +8254,7 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/djinn_0.webp"
+      "https://release.botc.app/resources/characters/fabled/djinn.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -8260,7 +8278,7 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/ferryman_0.webp"
+      "https://release.botc.app/resources/characters/carousel/ferryman.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -8284,7 +8302,7 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/buddhist_0.webp"
+      "https://release.botc.app/resources/characters/fabled/buddhist.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -8310,7 +8328,7 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/hellslibrarian_0.webp"
+      "https://release.botc.app/resources/characters/fabled/hellslibrarian.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -8338,7 +8356,7 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/angel_0.webp"
+      "https://release.botc.app/resources/characters/fabled/angel.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -8364,7 +8382,7 @@
     "otherNight": 0,
     "setup": true,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/deusexfiasco_0.webp"
+      "https://release.botc.app/resources/characters/carousel/deusexfiasco.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -8392,7 +8410,7 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/revolutionary_0.webp"
+      "https://release.botc.app/resources/characters/fabled/revolutionary.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -8420,7 +8438,7 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/zenomancer_0.webp"
+      "https://release.botc.app/resources/characters/loric/zenomancer.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -8446,7 +8464,7 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/godofug_0.webp"
+      "https://release.botc.app/resources/characters/loric/godofug.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -8472,7 +8490,7 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/ventriloquist_0.webp"
+      "https://release.botc.app/resources/characters/loric/ventriloquist.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -8496,7 +8514,7 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/gardener_0.webp"
+      "https://release.botc.app/resources/characters/loric/gardener.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -8520,7 +8538,7 @@
     "otherNight": 0,
     "setup": true,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/pope_0.webp"
+      "https://release.botc.app/resources/characters/loric/pope.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -8544,7 +8562,7 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/hindu_0.webp"
+      "https://release.botc.app/resources/characters/loric/hindu.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -8568,7 +8586,7 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/knaves_0.webp"
+      "https://release.botc.app/resources/characters/loric/knaves.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -8592,7 +8610,7 @@
     "otherNight": 74,
     "setup": true,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/tor_0.webp"
+      "https://release.botc.app/resources/characters/loric/tor.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -8616,7 +8634,7 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/bootlegger_0.webp"
+      "https://release.botc.app/resources/characters/loric/bootlegger.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -8642,7 +8660,7 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/stormcatcher_0.webp"
+      "https://release.botc.app/resources/characters/loric/stormcatcher.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
@@ -8666,7 +8684,7 @@
     "otherNight": 0,
     "setup": false,
     "image": [
-      "https://castleq.github.io/pocket-grimoire/img/official/bigwig_0.webp"
+      "https://release.botc.app/resources/characters/loric/bigwig.webp"
     ],
     "jinxes": null,
     "setupAdjust": null,
